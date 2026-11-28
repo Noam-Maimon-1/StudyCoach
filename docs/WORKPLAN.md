@@ -38,7 +38,7 @@ Five hours works best as two fixed sessions, not scattered half-hours.
 
 **Goal:** a running skeleton and proof that the core LLM call works on my real material.
 
-- [ ] Pick the first course (most past exams, nearest exam) and collect its files: slides, 3+ past exams with solutions, syllabus, and the textbook or required reading if there is one · 0.5 h
+- [x] Pick the first course (most past exams, nearest exam) and collect its files: slides, 3+ past exams with solutions, syllabus, and the textbook or required reading if there is one · 0.5 h
 - [x] Create the `study-coach` repo on the personal GitHub, with README stub, `.gitignore`, `.env.example` · 0.5 h
 - [x] `docker-compose.yml` with Postgres + pgvector; confirm the `vector` extension loads · 1 h
 - [x] Python project (uv or poetry), FastAPI "hello" endpoint, SQLAlchemy connection · 1 h
