@@ -25,23 +25,32 @@ Read the relevant section of WORKPLAN.md before starting a task.
 ```bash
 docker compose up -d                       # Postgres + pgvector
 uv run pytest                              # all tests
-uv run python -m ingest <course> <folder>  # ingest course files
+uv sync                                    # install dependencies
+uv run uvicorn study_coach.main:app --reload  # API
+uv run python -m study_coach.ingest <course> <folder>  # ingest course files
 uv run python -m evals.classification      # question-classification eval
 uv run streamlit run ui/app.py             # MVP UI
 ```
 
 ## Repo layout
 
+Application code is one installable package under `src/study_coach/`
+(src layout); import it as `study_coach.<module>`.
+
 ```
-ingest/      PDF extraction, chunking, embeddings
-analysis/    exam splitting, question classification, heat map
-mastery/     mastery model and spaced repetition
-planner/     per-course priorities and scheduling
-strategist/  course profiles, cross-course allocation (Phase 5)
-agent/       tutor, examiner, mock exam (LangGraph from Phase 4)
-api/         FastAPI
+src/study_coach/
+  config.py    settings from .env (pydantic-settings)
+  db.py        SQLAlchemy engine and sessions
+  main.py      FastAPI app
+  ingest/      PDF extraction, chunking, embeddings
+  analysis/    exam splitting, question classification, heat map
+  mastery/     mastery model and spaced repetition
+  planner/     per-course priorities and scheduling
+  strategist/  course profiles, cross-course allocation (Phase 5)
+  agent/       tutor, examiner, mock exam (LangGraph from Phase 4)
+  models/      SQLAlchemy models
+migrations/  Alembic migrations
 ui/          Streamlit
-db/          models and Alembic migrations
 evals/       labelled sets, eval scripts, RESULTS.md
 tests/
 docs/
