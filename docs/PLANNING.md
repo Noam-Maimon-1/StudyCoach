@@ -168,7 +168,7 @@ The same stack as the personal dashboard, so linking the two is simple and the t
 
 | Layer | Choice | Why |
 | --- | --- | --- |
-| LLM | Claude or OpenAI via API | Explanations, classification, grading, structured output |
+| LLM | Claude via the Anthropic API | Explanations, classification, grading, structured output |
 | Orchestration | LangGraph | Modes (tutor, examiner, planner, strategist) and approval stops |
 | PDF extraction | PyMuPDF, plus OCR (Tesseract) for scans | Material and exams |
 | Embeddings and search | pgvector on Postgres | RAG with source citations |
@@ -246,7 +246,7 @@ By the end of phase 3 there is a tool I can study with for an exam; phases 4–5
 **Open decisions**
 
 - [ ] Which course first (ideally the one with the most past exams and the nearest exam)
-- [ ] Claude or OpenAI as the main model
+- [x] Claude or OpenAI as the main model: Claude (see DECISIONS.md)
 - [ ] Study hours and daily maximum for scheduling
 
 ## Dashboard link and portfolio
