@@ -36,6 +36,29 @@ uv run python -m ingest <course> <folder>  # ingest course files
 uv run streamlit run ui/app.py             # MVP UI
 ```
 
+## Local database
+
+Postgres 16 with the pgvector extension runs in Docker. It stores both the
+relational data and the embeddings.
+
+```bash
+cp .env.example .env        # first time only; set a real POSTGRES_PASSWORD
+docker compose up -d        # start; wait until `docker compose ps` shows "healthy"
+docker compose down         # stop (data is kept in the pgdata volume)
+docker compose down -v      # stop and delete all data
+```
+
+Verify that pgvector works (use your `POSTGRES_USER` / `POSTGRES_DB` if you
+changed them):
+
+```bash
+docker compose exec db psql -U studycoach -d studycoach \
+  -c "CREATE EXTENSION IF NOT EXISTS vector;" \
+  -c "SELECT '[1,2,3]'::vector;"
+```
+
+The last query should print `[1,2,3]`.
+
 ## Docs
 
 - [Planning](docs/PLANNING.md) — what the system is and why
