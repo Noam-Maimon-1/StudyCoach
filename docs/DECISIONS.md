@@ -4,6 +4,7 @@ One entry per architecture decision. Newest first.
 
 | Date | Decision | Why | Rejected alternative |
 | --- | --- | --- | --- |
+| 2026-11-28 | Validate every LLM classification with a Pydantic model with a closed Enum for type | Invalid output is rejected, not stored | Free-text fields |
 | 2026-11-28 | Use Claude (Anthropic API) as the LLM | Strong reasoning and long context for course material | OpenAI |
 | 2026-11-28 | Use uv for dependency management | Fast, single tool for venv + lockfile | Poetry |
 | 2026-11-28 | Use Postgres + pgvector for both relational data and embeddings | One DB to run and back up | A separate vector DB (e.g. Qdrant/Pinecone) |

@@ -5,6 +5,7 @@
 
 # Course material — never committed
 data/
+spike/questions.txt
 
 # Python
 __pycache__/
