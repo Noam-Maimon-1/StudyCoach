@@ -42,7 +42,7 @@ Five hours works best as two fixed sessions, not scattered half-hours.
 - [x] Create the `study-coach` repo on the personal GitHub, with README stub, `.gitignore`, `.env.example` · 0.5 h
 - [x] `docker-compose.yml` with Postgres + pgvector; confirm the `vector` extension loads · 1 h
 - [x] Python project (uv or poetry), FastAPI "hello" endpoint, SQLAlchemy connection · 1 h
-- [ ] Choose the LLM provider, get an API key, set a monthly spending limit · 0.5 h
+- [x] Choose the LLM provider, get an API key, set a monthly spending limit · 0.5 h
 - [ ] **Spike:** a script that sends one past-exam question to the LLM and gets back a Pydantic object (`topic`, `type`, `points`) · 1.5 h
 
 **Done when:** `docker compose up` starts everything, and the spike classifies 5 real questions sensibly.
