@@ -245,7 +245,7 @@ By the end of phase 3 there is a tool I can study with for an exam; phases 4–5
 
 **Open decisions**
 
-- [ ] Which course first (ideally the one with the most past exams and the nearest exam)
+- [x] Which course first (ideally the one with the most past exams and the nearest exam): Intro to Data Communication (372-1-3041)
 - [x] Claude or OpenAI as the main model: Claude (see DECISIONS.md)
 - [ ] Study hours and daily maximum for scheduling
 
