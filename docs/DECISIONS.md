@@ -1,0 +1,11 @@
+# Decisions
+
+One entry per architecture decision. Newest first.
+
+| Date | Decision | Why | Rejected alternative |
+| --- | --- | --- | --- |
+| 2026-11-28 | Streamlit for the MVP UI; React in Phase 5 | Every pre-exam hour goes to features I use | React from day one |
+| 2026-11-28 | Tutor anchored in the course, expanding beyond the slides with source labels | Slides are often thin; exams still expect the lecturer's definitions | Answer only from slides; unrestricted model knowledge |
+| 2026-11-27 | Mastery, scheduling and allocation in deterministic code | Predictable, testable, explainable | Letting the LLM decide what to study |
+| 2026-11-27 | Study Coach as a separate project from the personal dashboard, linked over MCP | Different problem and core tech; two focused portfolio projects | One combined project |
+| 2026-11-27 | Use existing LLMs via API (prompting + RAG), no fine-tuning | Course material is knowledge, which RAG handles; fine-tuning changes behaviour, not facts | Fine-tuning a model on course material |
