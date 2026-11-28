@@ -4,6 +4,7 @@ One entry per architecture decision. Newest first.
 
 | Date | Decision | Why | Rejected alternative |
 | --- | --- | --- | --- |
+| 2026-11-28 | Use uv for dependency management | Fast, single tool for venv + lockfile | Poetry |
 | 2026-11-28 | Use Postgres + pgvector for both relational data and embeddings | One DB to run and back up | A separate vector DB (e.g. Qdrant/Pinecone) |
 | 2026-11-28 | Streamlit for the MVP UI; React in Phase 5 | Every pre-exam hour goes to features I use | React from day one |
 | 2026-11-28 | Tutor anchored in the course, expanding beyond the slides with source labels | Slides are often thin; exams still expect the lecturer's definitions | Answer only from slides; unrestricted model knowledge |

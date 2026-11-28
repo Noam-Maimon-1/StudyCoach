@@ -59,6 +59,21 @@ docker compose exec db psql -U studycoach -d studycoach \
 
 The last query should print `[1,2,3]`.
 
+## Backend
+
+Requires [uv](https://docs.astral.sh/uv/) and Python 3.12. Start the local
+database first (see above); the app reads its settings from `.env`.
+
+```bash
+uv sync                                              # create .venv and install dependencies
+uv run uvicorn study_coach.main:app --reload         # API on http://localhost:8000
+uv run pytest                                        # tests
+```
+
+Check it: `GET /hello` returns `{"message": "hello"}`, and `GET /health/db`
+returns `{"db": "ok", "pgvector": true}` while the database is up.
+Interactive API docs are at http://localhost:8000/docs.
+
 ## Docs
 
 - [Planning](docs/PLANNING.md) — what the system is and why
